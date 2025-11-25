@@ -2,7 +2,7 @@ import pandas as pd
 import seaborn as sns
 import matplotlib.pyplot as plt
 
-data=pd.read_csv(r"C:\Users\HP\OneDrive\Desktop\DAwithPython\covid_19_data.csv")
+data=pd.read_csv("Your_Data_Path")
 #print(data.head())
 
 
@@ -50,4 +50,5 @@ data=data[~(data.Confirmed<10)]
 
 
 """ Q6-B. Sort the entire data wrt no. of recovered cases in descending order. """
+
 print(data.sort_values(by=['Recovered'],ascending=False))
